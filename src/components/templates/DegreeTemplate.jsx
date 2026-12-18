@@ -477,11 +477,10 @@ export function DegreeBack({ data, verifyUrl, cardRef }) {
                     </td>
                     <td className="py-2 px-3 border border-slate-200 text-center">
                       <span
-                        className={`inline-block px-2 py-0.5 rounded text-[10px] font-bold ${
-                          pass
-                            ? 'bg-emerald-100 text-emerald-800'
-                            : 'bg-rose-100 text-rose-800'
-                        }`}
+                        className={`inline-block px-2 py-0.5 rounded text-[10px] font-bold ${pass
+                          ? 'bg-emerald-100 text-emerald-800'
+                          : 'bg-rose-100 text-rose-800'
+                          }`}
                       >
                         {pass ? 'PASS' : 'FAIL'}
                       </span>
